@@ -37,7 +37,7 @@ Open **Backlink history** to see when a link was first found, went missing or ap
 
 **Why did KizilCoBot visit my site?** KizilCo operates this crawler for user-requested SEO audits and backlink checks. It reads public pages, navigation links and sitemaps. If someone checks a different website, KizilCoBot may also visit a page on your site to confirm that it links to that website. Reports point back to the pages checked.
 
-**How can I identify it?** Look for `KizilCoBot/1.0` in your access logs. A user agent alone cannot prove who sent a request. KizilCoBot signs HTTPS requests with Web Bot Auth. Site administrators can verify signatures using the Ed25519 public key in the [signed key directory](https://kizilco-seo-scanner-u3momh2vra-uc.a.run.app/.well-known/http-message-signatures-directory).
+**How can I identify it?** Look for `KizilCoBot/1.0` in your access logs. A user agent alone cannot prove who sent a request. KizilCoBot signs HTTPS requests with Web Bot Auth. Site administrators can verify signatures using the Ed25519 public key in the [signed key directory](https://bot.kizilco.com/.well-known/http-message-signatures-directory).
 
 **How do I control access?** KizilCoBot checks robots.txt. To exclude the entire site, add the following group to the robots.txt file at the root of the relevant host.
 
