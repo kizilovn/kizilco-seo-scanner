@@ -33,6 +33,8 @@ Open **Backlink history** to see when a link was first found, went missing or ap
 
 ## KizilCoBot
 
+**What goes to OpenAI?** For optional AI recommendations, KizilCo may send public page content and technical findings collected by KizilCoBot to OpenAI. The scanner excludes Google account tokens, lists of Google properties and imported reports from Google Analytics and Search Console. See the [SEO Scanner Privacy Policy](https://www.kizilco.com/pages/seo-scanner-privacy) for details.
+
 **Why did KizilCoBot visit my site?** KizilCo operates this crawler for user-requested SEO audits and backlink checks. It reads public pages, navigation links and sitemaps. If someone checks a different website, KizilCoBot may also visit a page on your site to confirm that it links to that website. Reports point back to the pages checked.
 
 **How can I identify it?** Look for `KizilCoBot/1.0` in your access logs. A user agent alone cannot prove who sent a request. KizilCoBot signs HTTPS requests with Web Bot Auth. Site administrators can verify signatures using the Ed25519 public key in the [signed key directory](https://kizilco-seo-scanner-u3momh2vra-uc.a.run.app/.well-known/http-message-signatures-directory).
