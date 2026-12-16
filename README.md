@@ -31,6 +31,23 @@ To see how many different sites link to you, choose **Verified** and **One per d
 
 Open **Backlink history** to see when a link was first found, went missing or appeared again. If the source page blocks access, the scanner waits for more evidence before marking the link as lost.
 
+## KizilCoBot
+
+**Why did KizilCoBot visit my site?** KizilCo operates this crawler for user-requested SEO audits and backlink checks. It reads public pages, navigation links and sitemaps. If someone checks a different website, KizilCoBot may also visit a page on your site to confirm that it links to that website. Reports point back to the pages checked.
+
+**How can I identify it?** Look for `KizilCoBot/1.0` in your access logs. A user agent alone cannot prove who sent a request. KizilCoBot signs HTTPS requests with Web Bot Auth. Site administrators can verify signatures using the Ed25519 public key in the [signed key directory](https://kizilco-seo-scanner-u3momh2vra-uc.a.run.app/.well-known/http-message-signatures-directory).
+
+**How do I control access?** KizilCoBot checks robots.txt. To exclude the entire site, add the following group to the robots.txt file at the root of the relevant host.
+
+```text
+User-agent: KizilCoBot
+Disallow: /
+```
+
+To exclude only one section, replace `/` with a path such as `/members/`. Use authentication for private content. If the website refuses access or requests a browser check, the scanner reports the restriction.
+
+**Questions about a visit?** Email [KizilCo](mailto:nick@kizilco.com) with the domain, public path and time of the request, including your time zone. Omit cookies, passwords, query parameters and private report links.
+
 ## Frequently asked questions
 
 ### Can I use KizilCo SEO Scanner on its own?
