@@ -30,6 +30,14 @@ In this example, all ten pages passed the title check, but three product images 
 
 If a site restricts access, the scanner may show a partial report. Check the date on any archived homepage before using it to plan changes.
 
+## Share your results or ask for help
+
+Below **Potential competitors**, choose an action.
+
+- **Share this report** opens your sharing options. You can share the full HTML file on supported devices or download it to forward later. The file includes page details. For a shorter version, choose **Create public link**. Anyone with the link can read the summary. Page details and Google data stay private. Use **Disable link** to stop access to the summary.
+- **Send this report to your email** opens the email form. Enter your address and choose **Send my report** to receive a private link.
+- **Fix SEO issues** takes you to the estimate form. Enter your name and email, then check the consent box and submit the form if you want KizilCo to contact you.
+
 ## Check who links to you
 
 Open **Backlinks** and keep the report open. Source checks run automatically and can continue after the main report is ready. You can review available results while you wait.
@@ -39,6 +47,8 @@ Open **Backlinks** and keep the report open. Source checks run automatically and
 - Open **Backlink history** to see which links were found, lost or restored.
 
 ## Privacy and Google access
+
+To display competitor icons, your browser requests them from Google. Google sees your IP address and the competitor’s domain. The request excludes your report link and contact details.
 
 Google access is optional and read-only for the properties you select. [Manage Google reports](https://www.kizilco.com/pages/seo-scanner-google-connection).
 
