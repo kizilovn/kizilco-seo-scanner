@@ -4,6 +4,10 @@
 
 ## December 17, 2026
 
+### Recheck backlinks during testing
+
+We’ve temporarily lifted the shared and per-domain limits on backlink lookups in the web scanner. If you saw “Index request limit reached,” reopen your online report to load the sources. A listed domain is a possible source until the scanner confirms a link on a page it can read.
+
 ### Scan up to 100 pages
 
 The scanner now includes every eligible page it finds up to 100, including the homepage. On larger sites it selects 100 priority pages. Compare the discovered, selected and analyzed counts to see what the report covers. Some pages may block access or take too long to respond.
