@@ -4,6 +4,24 @@
 
 ## December 17, 2026
 
+### Scan up to 100 pages
+
+The scanner now includes every eligible page it finds up to 100, including the homepage. On larger sites it selects 100 priority pages. Compare the discovered, selected and analyzed counts to see what the report covers. Some pages may block access or take too long to respond.
+
+### Read one continuous report
+
+Each finding has its own explanation, suggested fix and way to check the result. Jump directly to a section without page numbers or repeated headers. Potential competitors and the optional request for a cost estimate now follow the results in the same view.
+
+Tap a question mark on your phone to keep an explanation open. Tap again, tap outside or use the close button to dismiss it. On desktop, hover over a metric or focus it with the keyboard.
+
+### Check a domain and its referring sites
+
+KizilCo Domain Score uses public Common Crawl data. The report shows the scanned domain first and includes scores for referring domains where data is available. A dash means there is no score available.
+
+### Choose how to start
+
+[Open the SEO scanner or browse CRM products](https://www.kizilco.com/pages/crm-and-seo). Before a scan, you can see what Google Analytics and Search Console add to the report. Connecting either service is optional and read-only.
+
 ### Follow a domain redirect
 
 When a website sends visitors to a different domain, the report shows where they land. To start a separate audit, select the **Scan** button that shows the new domain. Choose **New analysis** if you want to enter a different address.
