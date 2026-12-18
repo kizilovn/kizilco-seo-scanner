@@ -2,6 +2,12 @@
 
 [Check your website](https://www.kizilco.com/pages/free-seo-audit#seo-check) · [How to read your report](README.md#how-to-read-your-report)
 
+## December 18, 2026
+
+### Share your report or request an estimate
+
+Potential competitors now appear with their site icons when available. At the end of your report, you can share the full HTML file, create a public summary link, or email yourself a private link. **Fix SEO issues** takes you to the contact form. You decide whether to send the request.
+
 ## December 17, 2026
 
 ### Recheck backlinks during testing
